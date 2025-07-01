@@ -7,10 +7,13 @@
 
 1. Make sure the model is selected in the **Hierarchy**.
 2. Use the **Eye Height** slider in the **VRoid Avatar Metadata** script to adjust the height of the camera. Make sure the eyes fall right between the 2 green lines.
+
 ![](https://i.imgur.com/U66safF.gif)
 2. Use the **Voice** dropdown menu to set the voice the model will use. **Default** will use the gender the player selected during profile creation.
+
 ![](https://i.imgur.com/B5tnLi3.gif)
 3. Click *Overrides** and **Apply All* to save the changes.
+
 ![](https://i.imgur.com/QnDWQVA.gif)
 ## Uploading (optional, but recommended)
 You can upload the model to an online server that allows other players to see it even if they haven't downloaded it themselves. They still can't use it or save it if you haven't shared the file with them.
