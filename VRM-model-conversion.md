@@ -9,10 +9,12 @@
 2. Use the **Eye Height** slider in the **VRoid Avatar Metadata** script to adjust the height of the camera. Make sure the eyes fall right between the 2 green lines.
 
 ![](https://i.imgur.com/U66safF.gif)
+
 2. Use the **Voice** dropdown menu to set the voice the model will use. **Default** will use the gender the player selected during profile creation.
 
 ![](https://i.imgur.com/B5tnLi3.gif)
-3. Click *Overrides** and **Apply All* to save the changes.
+
+3. Click **Overrides** and **Apply All** to save the changes.
 
 ![](https://i.imgur.com/QnDWQVA.gif)
 ## Uploading (optional, but recommended)
