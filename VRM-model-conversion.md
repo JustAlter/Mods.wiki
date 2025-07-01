@@ -16,6 +16,14 @@ s
 
 ![](https://i.imgur.com/ws2LMGZ.gif)
 
+s
+
+![](https://i.imgur.com/365FlDJ.gif)
+
+s
+
+![](https://i.imgur.com/18CKMf2.gif)
+
 ## Customization
 
 1. Make sure the model is selected in the **Hierarchy**.
