@@ -24,8 +24,13 @@
 
 ![](https://i.imgur.com/365FlDJ.gif)
 
-7. Delete the model left in the scene.
+7. Delete the model left in the scene (the one named **"\/"** + **_the name of the original model_**).
+
 ![](https://i.imgur.com/18CKMf2.gif)
+
+8. Navigate to the Data folder of your model inside the **Avatars** folder. Open the **Exported** folder, then drag the exported model into the scene.
+
+![](https://i.imgur.com/ws2LMGZ.gif)
 
 ## Customization
 
