@@ -24,7 +24,7 @@
 
 ![](https://i.imgur.com/365FlDJ.gif)
 
-7. Delete the model left in the scene (the one named _"\" + the name of the original model_).
+7. Delete the model left in the scene.
 ![](https://i.imgur.com/18CKMf2.gif)
 
 ## Customization
