@@ -20,10 +20,12 @@
 ![](https://i.imgur.com/IbKfcRa.gif)
 
 5. Click the **VRM0** tab in the top menu, then click **Export to VRM 0.x**
+6. Click the **Make T-Pose** button, then click **Export**
 
 ![](https://i.imgur.com/365FlDJ.gif)
 
-![](https://i.imgur.com/18CKMf2.gif
+7. Delete the model left in the scene (the one named _"\" + the name of the original model_).
+![](https://i.imgur.com/18CKMf2.gif)
 
 ## Customization
 
