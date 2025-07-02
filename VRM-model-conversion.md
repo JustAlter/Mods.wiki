@@ -23,6 +23,8 @@
 
 ![](https://i.imgur.com/365FlDJ.gif)
 
+![](https://i.imgur.com/18CKMf2.gif
+
 ## Customization
 
 1. Make sure the model is selected in the **Hierarchy**.
