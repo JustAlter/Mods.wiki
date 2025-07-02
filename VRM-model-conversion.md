@@ -7,8 +7,9 @@
 ##  Importing
 
 1. Navigate to the **01_PLACE AVATARS HERE** folder in the **Project** area.
+2. Create a folder for the model you want to import, then enter it.
 
-![](https://i.imgur.com/IbKfcRa.gif)
+![](https://i.imgur.com/lHuNdkU.gif)
 
 2. Create a folder for the model you want to import, then enter it.
 
