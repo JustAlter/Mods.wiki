@@ -11,11 +11,11 @@
 
 ![](https://i.imgur.com/lHuNdkU.gif)
 
-2. Create a folder for the model you want to import, then enter it.
 
-![](https://i.imgur.com/tejviLO.gif)
 
 3. Drag your *.vrm model into that folder. Wait for the importing process to finish.
+
+![](https://i.imgur.com/tejviLO.gif)
 
 ![](https://i.imgur.com/tejviLO.gif)
 
