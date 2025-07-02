@@ -1,9 +1,3 @@
-# 
-## a
-
-## a
-## aa
-
 ##  Importing
 
 1. Navigate to the **01_PLACE AVATARS HERE** folder in the **Project** area.
