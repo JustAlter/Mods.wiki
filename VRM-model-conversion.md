@@ -15,8 +15,6 @@
 
 ![](https://i.imgur.com/tejviLO.gif)
 
-![](https://i.imgur.com/tejviLO.gif)
-
 4. Use the **Scale Tool** to adjust the height of the model.
 
 ![](https://i.imgur.com/IbKfcRa.gif)
