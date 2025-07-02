@@ -4,23 +4,25 @@
 ## a
 ## aa
 
-##  AAAAAA
+##  Importing
+
+1. Navigate to the **01_PLACE AVATARS HERE** folder in the **Project** area.
 
 ![](https://i.imgur.com/IbKfcRa.gif)
 
-s
+2. Create a folder for the model you want to import, then enter it.
 
 ![](https://i.imgur.com/tejviLO.gif)
 
-s
+3. Drag your *.vrm model into that folder. Wait for the importing process to finish.
 
 ![](https://i.imgur.com/ws2LMGZ.gif)
 
-s
+4. Use the **Scale Tool** to adjust the height of the model.
 
 ![](https://i.imgur.com/365FlDJ.gif)
 
-s
+5. Click the **VRM0** tab in the top menu, then click **Export to VRM 0.x**
 
 ![](https://i.imgur.com/18CKMf2.gif)
 
