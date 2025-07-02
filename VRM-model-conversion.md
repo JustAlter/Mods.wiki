@@ -11,8 +11,6 @@
 
 ![](https://i.imgur.com/lHuNdkU.gif)
 
-
-
 3. Drag your *.vrm model into that folder. Wait for the importing process to finish.
 
 ![](https://i.imgur.com/tejviLO.gif)
