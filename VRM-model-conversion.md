@@ -16,15 +16,15 @@
 
 3. Drag your *.vrm model into that folder. Wait for the importing process to finish.
 
-![](https://i.imgur.com/ws2LMGZ.gif)
+![](https://i.imgur.com/tejviLO.gif)
 
 4. Use the **Scale Tool** to adjust the height of the model.
 
-![](https://i.imgur.com/365FlDJ.gif)
+![](https://i.imgur.com/IbKfcRa.gif)
 
 5. Click the **VRM0** tab in the top menu, then click **Export to VRM 0.x**
 
-![](https://i.imgur.com/18CKMf2.gif)
+![](https://i.imgur.com/365FlDJ.gif)
 
 ## Customization
 
