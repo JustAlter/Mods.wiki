@@ -59,6 +59,13 @@ You can upload the model to an online server that allows other players to see it
 2. Click the **VRM0** tab in the top menu.
 3. Click **Export**.
 4. Wait for the process to finish, then click **Close**.
-5. The model will be copied to the folder you defined before.
 
 ![](https://i.imgur.com/tyUbNYS.gif)
+
+5. The model will be copied to the folder you defined before (by default, it will be inside the **_Converted** folder in the **Avatars **folder).
+
+![](https://i.imgur.com/byz02qm.png)
+
+6. Copy the avatar file to the **Avatars** folder of the mod.
+
+![](https://i.imgur.com/XxdNMR9.png)
